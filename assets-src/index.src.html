@@ -137,9 +137,10 @@ body.menu-on .dock,body.menu-on .wa-flut{display:none!important}
 .hero .lead{margin-bottom:28px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .hero-sinais{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:16px;color:var(--salvia-txt)}
-.hero-sinais span{display:inline-flex;align-items:center;gap:8px}
+.hero-sinais>span{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
+.hero-sinais b{white-space:nowrap}
 .hero-sinais b{color:var(--cafe);font-weight:600}
-.hero-sinais svg{width:18px;height:18px;flex:none;color:var(--salvia-txt)}
+.hero-sinais>span>svg{width:18px;height:18px;flex:none;color:var(--salvia-txt)}
 .estrelas{display:inline-flex;gap:2px;color:var(--madeira-txt)}
 .estrelas svg{width:16px;height:16px}
 /* foto no formato dos espelhos do estúdio, com a luz em volta */
@@ -445,7 +446,7 @@ footer.rod{background:#33342D;color:#E4DFD3;padding:48px 0 calc(28px + env(safe-
     <a class="btn btn-wa" href="#" data-wa="geral"><img class="av" src="img/tati-rosto-80.jpg" alt="" width="40" height="40">Chamar a Tati</a>
    </div>
    <div class="hero-sinais">
-    <span><span class="estrelas" aria-hidden="true">★★★★★</span><b><span data-conta="5,0">5,0</span> no Google</b>, <span data-conta="49">49</span> avaliações</span>
+    <span><span class="estrelas" aria-hidden="true">{{ESTRELAS}}</span><b><span data-conta="5,0">5,0</span> no Google</b><span>com <span data-conta="49">49</span> avaliações</span></span>
     <span>{{PIN}} R. Justino Cardoso da Silveira, 18</span>
    </div>
   </div>
@@ -611,7 +612,7 @@ footer.rod{background:#33342D;color:#E4DFD3;padding:48px 0 calc(28px + env(safe-
   <div class="est-top">
    <div class="nota rv">
     <span class="num" data-conta="5,0">5,0</span>
-    <div><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p><b><span data-conta="49">49</span> avaliações no Google.</b><br>O que os alunos escrevem:</p></div>
+    <div><span class="estrelas" role="img" aria-label="5 estrelas">{{ESTRELAS}}</span><p><b><span data-conta="49">49</span> avaliações no Google.</b><br>O que os alunos escrevem:</p></div>
    </div>
    <div class="setas rv d1"><button class="seta ant" type="button" aria-label="Anterior" data-car="dep" data-dir="-1">{{SETA}}</button><button class="seta" type="button" aria-label="Próximo" data-car="dep" data-dir="1">{{SETA}}</button></div>
   </div>
